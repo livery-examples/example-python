@@ -1,11 +1,8 @@
 # Written by `fm sync` from the ty extension; the gate keeps it
 # matching. Edit inside the region at the end, which is the repository's
 # own; an edit anywhere else is drift.
-#
-# The scope is the packages themselves; the tests are read as consumer
-# code by the type checkers that narrow by paths.
 [src]
-include = ["packages/cli/src", "packages/core/src"]
+include = ["packages/**/src", "packages/**/tests"]
 
 [environment]
 # Every platform at once (ty checks the union), 3.11 floor.

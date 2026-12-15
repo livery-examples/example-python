@@ -21,7 +21,37 @@ classifiers = [
 package = false
 default-groups = ["dev", "docs"]
 exclude-newer = "30d"
-exclude-newer-package = { "livery-extensions-agents" = false, "livery-extensions-basedpyright" = false, "livery-extensions-changelog" = false, "livery-extensions-coverage" = false, "livery-extensions-docs" = false, "livery-extensions-issues" = false, "livery-extensions-launchers" = false, "livery-extensions-mkdocstrings" = false, "livery-extensions-mypy" = false, "livery-extensions-pages" = false, "livery-extensions-pyrefly" = false, "livery-extensions-pytest" = false, "livery-extensions-python" = false, "livery-extensions-queue" = false, "livery-extensions-ruff" = false, "livery-extensions-rumdl" = false, "livery-extensions-ssh" = false, "livery-extensions-ty" = false, "livery-extensions-typos" = false, "livery-extensions-workflow" = false, "livery-footman" = false, "livery-forge" = false, "livery-git" = false, "livery-lodge" = false, "livery-strongroom" = false, "livery-toolroom" = false, "livery-toolroom-env" = false, "livery-toolroom-registry" = false, "livery-workshop" = false }
+
+[tool.uv.exclude-newer-package]
+"livery-extensions-agents" = false
+"livery-extensions-basedpyright" = false
+"livery-extensions-changelog" = false
+"livery-extensions-coverage" = false
+"livery-extensions-docs" = false
+"livery-extensions-issues" = false
+"livery-extensions-launchers" = false
+"livery-extensions-mkdocstrings" = false
+"livery-extensions-mypy" = false
+"livery-extensions-pages" = false
+"livery-extensions-pyrefly" = false
+"livery-extensions-pytest" = false
+"livery-extensions-python" = false
+"livery-extensions-queue" = false
+"livery-extensions-ruff" = false
+"livery-extensions-rumdl" = false
+"livery-extensions-ssh" = false
+"livery-extensions-ty" = false
+"livery-extensions-typos" = false
+"livery-extensions-workflow" = false
+"livery-footman" = false
+"livery-forge" = false
+"livery-git" = false
+"livery-lodge" = false
+"livery-strongroom" = false
+"livery-toolroom" = false
+"livery-toolroom-env" = false
+"livery-toolroom-registry" = false
+"livery-workshop" = false
 
 [tool.uv.workspace]
 # The members, explicitly: each is a package with a contract of its
@@ -29,7 +59,10 @@ exclude-newer-package = { "livery-extensions-agents" = false, "livery-extensions
 # re-derive the same list while letting a stray directory join
 # unnoticed. A non-python member (a cpp-conan package) is no uv project
 # and never appears.
-members = ["packages/cli", "packages/core"]
+members = [
+    "packages/cli",
+    "packages/core",
+]
 
 [tool.uv.sources]
 example-cli = { workspace = true }

@@ -1,13 +1,12 @@
 # Written by `fm sync` from the pyrefly extension; the gate keeps
-# it matching. Edit inside the region at the end, which is the
-# repository's own; an edit anywhere else is drift.
+# it matching. Edit inside the region at the end, which is the repository's
+# own; an edit anywhere else is drift.
 #
-# The packages themselves. Preset `default`, not `strict`: strict
-# demands @override, and `typing.override` is Python 3.12+; a library
-# that supports 3.11 cannot spell it without the typing_extensions
-# backport as a runtime dependency.
+# Preset `default`, not `strict`: strict demands @override, and
+# `typing.override` is Python 3.12+; a library that supports 3.11 cannot
+# spell it without the typing_extensions backport as a runtime dependency.
 preset = "default"
-project-includes = ["packages/cli/src", "packages/core/src"]
+project-includes = ["packages/**/src", "packages/**/tests"]
 # Both path heuristics off: a checkout under a dot-directory (a
 # `.claude/worktrees/` worktree) silently skips every include, and the
 # check fails on "no files matched". At the root neither setting
