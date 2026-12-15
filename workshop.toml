@@ -2,17 +2,68 @@
 name = "example-python"
 description = "Pure-Python monorepo example exercising Python, docs, quality, workflow, issues, queue, agents, and launcher extensions."
 namespace = "example"
-authors = [{ name = "Willem Kokke", email = "willem@humain-studios.com" }]
+authors = [{ name = "Willem Kokke", email = "mail@willem.net" }]
 copyright-year = "2026"
-extensions = ["agents", "basedpyright", "changelog", "coverage", "launchers", "mkdocstrings", "mypy", "pages", "pyrefly", "pytest", "python", "queue", "ruff", "rumdl", "ssh", "ty", "typos", "issues"]
+extensions = [
+    "agents",
+    "basedpyright",
+    "changelog",
+    "coverage",
+    "launchers",
+    "mkdocstrings",
+    "mypy",
+    "pages",
+    "pyrefly",
+    "pytest",
+    "python",
+    "queue",
+    "ruff",
+    "rumdl",
+    "ssh",
+    "ty",
+    "typos",
+    "issues",
+]
 
 [forge]
 kind = "github"
 
+[owners]
+users = ["willemkokke"]
+
+[dependencies]
+exclude-newer = "30d"
+exclude-newer-allow = ["livery-*"]
+
 [toolroom]
 index = "https://tools.livery.sh/"
 
+[phases.typecomplete.basedpyright]
+enabled = true
+
+[coverage]
+floor = 100
+
+[tests]
+selection = "on"
+
+[queue]
+mode = "batched"
+
+[[registries.python]]
+store = "releases"
+
 [ci]
-runners = ["ubuntu-latest"]
+runners = ["linux", "macos", "windows"]
+pull-request-runners = ["linux"]
+auto-balance = true
+speed-marks = true
 required-context = "gate"
 main-check = "if-unproved"
+
+[[ci.tasks]]
+trigger = "scheduled"
+task = "workflow.canary"
+args = ["--armed", "--release", "--keep-releases=5"]
+access = "write"
+once = true

@@ -7,7 +7,7 @@
 # that supports 3.11 cannot spell it without the typing_extensions
 # backport as a runtime dependency.
 preset = "default"
-project-includes = ["tasks.py"]
+project-includes = ["packages/cli/src", "packages/core/src"]
 # Both path heuristics off: a checkout under a dot-directory (a
 # `.claude/worktrees/` worktree) silently skips every include, and the
 # check fails on "no files matched". At the root neither setting

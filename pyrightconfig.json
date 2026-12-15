@@ -2,7 +2,7 @@
   // Written by `fm sync` from the basedpyright extension; the
   // gate keeps it matching. Edit inside the region at the end, which is
   // the repository's own; an edit anywhere else is drift.
-  "include": ["tasks.py"],
+  "include": ["packages", "tasks.py"],
   // A conan recipe is conan's input, read by conan's own interpreter
   // where the conan package lives; the workspace venv never has it, so
   // the checker that reads the whole tree skips the recipes. A member

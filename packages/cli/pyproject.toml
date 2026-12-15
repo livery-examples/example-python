@@ -1,0 +1,37 @@
+# Seeded from the python-library template at
+# birth; this file is the workspace's own. Edit it directly:
+# nothing rewrites it.
+[build-system]
+requires = ["uv_build>=0.11,<0.14"]
+build-backend = "uv_build"
+
+[project]
+name = "example-cli"
+version = "0.0.0"
+description = "example-cli: a package of the example-python workspace."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Willem Kokke", email = "mail@willem.net" }]
+dependencies = ["example-core>=0.0.0"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Typing :: Typed",
+]
+
+# The command line: installing the package puts example-cli on PATH,
+# and `fm run` starts it from the workspace's environment.
+[project.scripts]
+example-cli = "example.cli.__main__:main"
+
+[project.urls]
+Repository = "https://github.com//example-python"
+
+[tool.uv.build-backend]
+# PEP 420 namespace: the importable package is example.cli and
+# there is no example/__init__.py anywhere in this repository.
+module-name = "example.cli"

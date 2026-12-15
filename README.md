@@ -4,7 +4,8 @@
 -->
 # example-python
 
-Pure-Python monorepo example exercising Python, docs, quality, workflow, issues, queue, agents, and launcher extensions.
+Pure-Python monorepo example exercising Python, docs, quality,
+workflow, issues, queue, agents, and launcher extensions.
 
 ## Development
 

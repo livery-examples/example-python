@@ -33,7 +33,7 @@ name-from = "ssh.environment"
 [governance.protection]
 required-contexts = ["gate"]
 require-pipeline-success = true
-strict = true
+strict = false
 
 [governance.features]
 issues = true
