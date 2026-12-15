@@ -1,0 +1,18 @@
+[workspace]
+name = "example-python"
+description = "Pure-Python monorepo example exercising Python, docs, quality, workflow, issues, queue, agents, and launcher extensions."
+namespace = "example"
+authors = [{ name = "Willem Kokke", email = "willem@humain-studios.com" }]
+copyright-year = "2026"
+extensions = ["agents", "basedpyright", "changelog", "coverage", "launchers", "mkdocstrings", "mypy", "pages", "pyrefly", "pytest", "python", "queue", "ruff", "rumdl", "ssh", "ty", "typos", "issues"]
+
+[forge]
+kind = "github"
+
+[toolroom]
+index = "https://tools.livery.sh/"
+
+[ci]
+runners = ["ubuntu-latest"]
+required-context = "gate"
+main-check = "if-unproved"
