@@ -14,7 +14,7 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "Willem Kokke", email = "mail@willem.net" }]
-dependencies = ["example-core>=0.0.0"]
+dependencies = ["example-core>=0.0.0,<0.0.1a0"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Environment :: Console",

@@ -10,5 +10,5 @@
     "src/example/core/py.typed",
     "tests/test_core_package.py"
   ],
-  "cliff.toml": "7f52fe8f1d3baa5bba76f687caa5a8f0ab5396da2e988e6a1133c08d5e1bd3e0"
+  "cliff.toml": "fff66bab1fec498ca657cfe5275c8537465e4dfdc535a139997f6ca8398e82d0"
 }
