@@ -8,13 +8,13 @@ build-backend = "uv_build"
 [project]
 name = "example-cli"
 version = "0.0.0"
-description = "example-cli: a package of the example-python workspace."
+description = "Command-line interface built on example-core."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "Willem Kokke", email = "mail@willem.net" }]
-dependencies = ["example-core>=0.0.0"]
+dependencies = ["example-core>=0.0.0,<0.0.1a0"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Environment :: Console",

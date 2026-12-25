@@ -8,7 +8,7 @@ build-backend = "uv_build"
 [project]
 name = "example-core"
 version = "0.0.0"
-description = "example-core: a package of the example-python workspace."
+description = "Core pure-Python helpers for example-python."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]

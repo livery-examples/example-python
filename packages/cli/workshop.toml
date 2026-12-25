@@ -1,9 +1,0 @@
-# Seeded from the python-library preset at birth; this file is the
-# workspace's own. Edit it directly: nothing rewrites it.
-extensions = ["python"]
-name = "example-cli"
-description = "Command-line interface built on example-core."
-
-[[depends]]
-path = "packages/core"
-floor = "0.0.0"

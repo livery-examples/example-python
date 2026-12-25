@@ -12,5 +12,5 @@
     "tests/test_cli_cli.py",
     "tests/test_cli_package.py"
   ],
-  "cliff.toml": "dda9c0f43ae4ac255642c6af9baa70d2f1d534ae0c64b77d1cd712e0307f0ef8"
+  "cliff.toml": "369b9a7791f432d22724a381ba52c601277c316b475fcee33c006478ffc7f33a"
 }
