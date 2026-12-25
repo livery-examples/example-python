@@ -60,15 +60,12 @@ provider = "ssh"
 
 [ci]
 runners = ["linux", "macos", "windows"]
-pull-request-runners = ["linux"]
 auto-balance = true
-speed-marks = true
 required-context = "gate"
 main-check = "if-unproved"
 
 [[ci.tasks]]
-trigger = "scheduled"
+trigger = "maintenance"
 task = "workflow.canary"
 args = ["--armed", "--release", "--keep-releases=5"]
 access = "write"
-once = true
