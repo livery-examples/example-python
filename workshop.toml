@@ -58,8 +58,12 @@ name = "docs"
 path = "site"
 provider = "ssh"
 
+[subtrees."packages/core".ci]
+platform-neutral = true
+
 [ci]
 runners = ["linux", "macos", "windows"]
+affected-legs = true
 auto-balance = true
 required-context = "gate"
 main-check = "if-unproved"
