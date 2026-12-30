@@ -1,0 +1,1 @@
+{"evictions": [{"action": "evicted-red", "evicted_at": "2026-12-30T13:06:34+00:00", "head_sha": "ac044a360c7443c229d043c4ae7112c4da76683a", "pr_number": 13, "reason": ".github/workflows/ci.yml: gate (failure)"}], "schema": 1, "slots": [], "when": "2026-12-30T13:06:35.125247+00:00"}
