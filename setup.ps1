@@ -6,7 +6,7 @@ $_prevEap = $ErrorActionPreference
 $ErrorActionPreference = 'Stop'
 try {
     $_root = $PSScriptRoot
-    $_pin = '0.13.12'
+    $_pin = '0.13.10'
     if (-not (Get-Command uv -ErrorAction SilentlyContinue)) {
         $_dataBase = [Environment]::GetEnvironmentVariable('FOOTMAN_DATA_DIR')
         if (-not $_dataBase) {
@@ -23,7 +23,7 @@ try {
         if (-not (Test-Path (Join-Path $_uvDir 'uv.exe'))) {
             $env:UV_UNMANAGED_INSTALL = $_uvDir
             try {
-                Invoke-RestMethod 'https://astral.sh/uv/0.13.12/install.ps1' | Invoke-Expression
+                Invoke-RestMethod 'https://astral.sh/uv/0.13.10/install.ps1' | Invoke-Expression
             } finally {
                 Remove-Item Env:UV_UNMANAGED_INSTALL -ErrorAction SilentlyContinue
             }
